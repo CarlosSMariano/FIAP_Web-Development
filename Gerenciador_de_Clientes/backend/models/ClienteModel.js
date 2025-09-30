@@ -7,4 +7,4 @@ let clientes =  [
 ];
 
 //Exporta o array para que outros arquivos(controller) possam usá-lo
-module.exports = clientes;
+module.exports = clientes
